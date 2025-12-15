@@ -1,6 +1,3 @@
-import React, { useEffect, useState } from 'react';
-
-import { getLicitacoes } from '../../../services/licitacoes.service';
 import CardLicitacoes from '../../../components/card-licitacoes';
 import useLoadData from '../../../hooks/useLoadData';
 

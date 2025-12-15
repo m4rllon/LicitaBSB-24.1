@@ -16,7 +16,7 @@ export default function CardLicitacoes({ data }) {
     <div className={styles.cardWrapper}>
       <h5 className={styles.cardTitle}>{data.nome_orgao}</h5>
 
-      <div>
+      <div className={styles.infosContainer}>
         <div className={styles.cardStatus}>
           <div className={styles.statusContainer}>
             <p data-testid="status-testid" className={styles.cardStatusText}>
@@ -43,6 +43,7 @@ export default function CardLicitacoes({ data }) {
           <p className={styles.cardDescricao}>{data.objeto}</p>
         </div>
       </div>
+
       <div>
         <a
           data-testid="link-testid"
